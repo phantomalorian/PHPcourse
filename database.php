@@ -1,4 +1,5 @@
 <?php
+
 $db_server = "localhost";
 $db_user = "root";
 $db_pass = "";
@@ -9,4 +10,5 @@ try {
 } catch (mysqli_sql_exception) {
     echo "Could not connect.";
 }
+
 ?>
